@@ -1,0 +1,1 @@
+How to package a game extension
