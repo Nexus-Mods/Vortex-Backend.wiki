@@ -1,1 +1,1 @@
-Welcome to the Vortex-Backend wiki!
+Welcome to the Vortex-Backend Wiki
