@@ -1,5 +1,3 @@
-# How to package a game extension
-
 This is for authors who have created a game extension for Vortex and want to upload it for others to enjoy.
 
 The easiest way for users to find and install extensions is through Vortex's built-in Extensions dialog. For your extension to be listed there, it needs to be part of our manifest and a few things need to happen:

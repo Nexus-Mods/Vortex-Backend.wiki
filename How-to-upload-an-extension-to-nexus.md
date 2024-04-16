@@ -1,5 +1,3 @@
-# How to upload an extension to Nexus
-
 Go to the [Modding Tools](https://www.nexusmods.com/site) section of Nexus Mods and click Upload. 
 
 ![alt text](image-1.png)
