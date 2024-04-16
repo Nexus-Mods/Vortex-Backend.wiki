@@ -6,7 +6,7 @@ The easiest way for users to find and install extensions is through Vortex's bui
 - Follow the rules of [Semantic Versioning](https://semver.org/). The `info.json` version should always exactly match what is specified when uploading to Nexus Mods
 - It has to be uploaded to [Nexus Mods](https://www.nexusmods.com/site), added to the correct category (Vortex > Extensions) and can only have a single file under "Main Files"
 
-- It has to be manually reviewed by us. Please see [How to submit a game extension for review](www.example.com)
+- It has to be manually reviewed by us. Please see [How to submit a game extension for review](How-to-submit-a-game-extension-for-review)
 
 ## Package structure and specifications
 
