@@ -69,9 +69,10 @@ The above files need to be placed in the top-level of the archive and not in a n
 ├── assets
     ├── fancy.jpg
     ├── icon.svg
+
+* mandatory
 ```
 
-\* mandatory
 
 ## Upload to Nexus
 
